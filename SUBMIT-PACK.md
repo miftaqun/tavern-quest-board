@@ -35,7 +35,7 @@ See README.md ("How it works", API table, security notes). Highlights for judges
   realms.
 
 ## Links
-- Public repo: <TO BE CREATED — push ~/workspace/gnome-hackathon/repo/>
+- Public repo: https://github.com/miftaqun/tavern-quest-board
 - Deployed realm (Onyx testnet): gno.land/r/nym-tavernquest777/tavernquests
 - Deployment link: https://onyx.testnets.gno.land/r/nym-tavernquest777/tavernquests
 - Deployer: g1mumj747ygja6t5cx72mdduw6p2n4epg05gh2kg (namespace nym-tavernquest777, namereg tx AGBwHzcFlZOe24zzyq1ppm2cKwQoCl82DbnTKXNyNGo=)
@@ -45,13 +45,12 @@ See README.md ("How it works", API table, security notes). Highlights for judges
 
 ## Submission requirements checklist (from the official page)
 - [x] Live deployment on the Gno.land testnet + deployment link
-- [ ] Public code repository
+- [x] Public code repository
 - [x] Genuine Gno component (a realm) — deployed
 - [x] README explaining the project
 - [ ] Demo video showing the project in action
 - [x] Short description of the project (above)
 
 ## Open items before submission
-1. Push the repo public (browser-create + connector push-files).
-2. Record the demo video (gnoweb board + the on-chain lifecycle).
-3. Submit on DoraHacks before 18 Dec 2026 08:00 WIB.
+1. Record the demo video (gnoweb board + the on-chain lifecycle).
+2. Submit on DoraHacks before 18 Dec 2026 08:00 WIB.
